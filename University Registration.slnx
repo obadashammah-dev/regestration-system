@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/BusinessLayer/">
+    <Project Path="../clsCourse/clsCourse.csproj" Id="c96c672a-f8f2-480d-879a-f71cfe1928bb" />
+    <Project Path="../clsEnrollment/clsEnrollment.csproj" Id="5eee55d7-134f-4a14-b4ba-0c6d7107d2ae" />
+    <Project Path="../clsPrerequisite/clsPrerequisite.csproj" Id="b5fec7d7-c1e1-49e6-8228-67faa9085935" />
+    <Project Path="../clsProfessor/clsProfessor.csproj" Id="017fb304-105b-48d4-b4de-73f45b2c5214" />
+    <Project Path="../clsStudent/clsStudent.csproj" Id="c5dc82a6-1bff-41b7-8348-dc55a9e235a5" />
+  </Folder>
+  <Folder Name="/DataAccessLayer/">
+    <Project Path="../clsCourseData/clsCourseData.csproj" Id="9a91848b-b399-4f16-8bcf-3df179ad03b6" />
+    <Project Path="../clsDataAccessSettings/clsDataAccessSettings.csproj" Id="57fea1f9-8590-4fcc-8be7-16da3cdc9187" />
+    <Project Path="../clsEnrollmentData/clsEnrollmentData.csproj" Id="c547019b-b2f2-4019-84f9-1ed5ebb68df9" />
+    <Project Path="../clsPerrequisiteData/clsPerrequisiteData.csproj" Id="53b5b2ea-3e07-484b-8c2d-1720285b8d5f" />
+    <Project Path="../clsProfessorData.cs/clsProfessorData.csproj" Id="772e5cab-400b-4c9e-8604-668a72895142" />
+    <Project Path="../clsStudentData/clsStudentData.csproj" Id="fe3ce193-2d8d-42e8-a6a2-9dd639115a49" />
+  </Folder>
+  <Folder Name="/UI/">
+    <Project Path="../frmMain/frmMain.csproj" Id="16fea1a3-65db-4653-9eb0-04b71f6a3273" />
+    <Project Path="../StudentAddForm/StudentAddForm.csproj" Id="b2a93c49-2a86-42a7-8e0d-acb3e54e679e" />
+    <Project Path="frmCouerses/frmCouerses.csproj" Id="b4eef9cd-b79e-4498-822d-c65d7ea3181a" />
+    <Project Path="frmSaveCourse/frmSaveCourse.csproj" Id="f7b18298-5a31-40cd-bf80-ed42167e2974" />
+    <Project Path="frmStudents/frmStudents.csproj" Id="bc15ec15-8090-44a4-b33b-cd849bb1db5b" />
+  </Folder>
+</Solution>
