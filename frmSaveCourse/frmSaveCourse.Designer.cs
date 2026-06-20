@@ -30,12 +30,10 @@
         {
             this.lblCouresName = new System.Windows.Forms.Label();
             this.lblProfessor = new System.Windows.Forms.Label();
-            this.lblDepartment = new System.Windows.Forms.Label();
             this.lblCredits = new System.Windows.Forms.Label();
             this.txtCourseName = new System.Windows.Forms.TextBox();
             this.txtCredits = new System.Windows.Forms.TextBox();
             this.cmbProfessor = new System.Windows.Forms.ComboBox();
-            this.cmbDepartment = new System.Windows.Forms.ComboBox();
             this.btnSave = new System.Windows.Forms.Button();
             this.btnCancel = new System.Windows.Forms.Button();
             this.SuspendLayout();
@@ -61,17 +59,6 @@
             this.lblProfessor.Size = new System.Drawing.Size(71, 17);
             this.lblProfessor.TabIndex = 1;
             this.lblProfessor.Text = "Professor:";
-            // 
-            // lblDepartment
-            // 
-            this.lblDepartment.AutoSize = true;
-            this.lblDepartment.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblDepartment.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(40)))), ((int)(((byte)(40)))));
-            this.lblDepartment.Location = new System.Drawing.Point(50, 205);
-            this.lblDepartment.Name = "lblDepartment";
-            this.lblDepartment.Size = new System.Drawing.Size(86, 17);
-            this.lblDepartment.TabIndex = 2;
-            this.lblDepartment.Text = "Department:";
             // 
             // lblCredits
             // 
@@ -112,16 +99,6 @@
             this.cmbProfessor.Size = new System.Drawing.Size(220, 25);
             this.cmbProfessor.TabIndex = 6;
             // 
-            // cmbDepartment
-            // 
-            this.cmbDepartment.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbDepartment.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.cmbDepartment.FormattingEnabled = true;
-            this.cmbDepartment.Location = new System.Drawing.Point(170, 200);
-            this.cmbDepartment.Name = "cmbDepartment";
-            this.cmbDepartment.Size = new System.Drawing.Size(220, 25);
-            this.cmbDepartment.TabIndex = 7;
-            // 
             // btnSave
             // 
             this.btnSave.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(242)))), ((int)(((byte)(235)))));
@@ -158,12 +135,10 @@
             this.ClientSize = new System.Drawing.Size(504, 381);
             this.Controls.Add(this.btnCancel);
             this.Controls.Add(this.btnSave);
-            this.Controls.Add(this.cmbDepartment);
             this.Controls.Add(this.cmbProfessor);
             this.Controls.Add(this.txtCredits);
             this.Controls.Add(this.txtCourseName);
             this.Controls.Add(this.lblCredits);
-            this.Controls.Add(this.lblDepartment);
             this.Controls.Add(this.lblProfessor);
             this.Controls.Add(this.lblCouresName);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
@@ -182,12 +157,10 @@
 
         private System.Windows.Forms.Label lblCouresName;
         private System.Windows.Forms.Label lblProfessor;
-        private System.Windows.Forms.Label lblDepartment;
         private System.Windows.Forms.Label lblCredits;
         private System.Windows.Forms.TextBox txtCourseName;
         private System.Windows.Forms.TextBox txtCredits;
         private System.Windows.Forms.ComboBox cmbProfessor;
-        private System.Windows.Forms.ComboBox cmbDepartment;
         private System.Windows.Forms.Button btnSave;
         private System.Windows.Forms.Button btnCancel;
     }

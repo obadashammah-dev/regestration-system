@@ -17,13 +17,16 @@ namespace UI
         enum enMode {edit=0,Add=1};
         private enMode _Mode= enMode.Add;
 
+        private clsCourse _course = null;
+
         public frmSaveCourse(int CouresId)
         {
             InitializeComponent();
 
-            clsCourse course = clsCourse.Find(CouresId);
+            _course = clsCourse.Find(CouresId);
+
             _CouresID=CouresId;
-            if (course != null) 
+            if (_course != null) 
             {
                 _Mode =enMode.edit;
                 _LoadCourseInfo();
@@ -51,12 +54,11 @@ namespace UI
         }
         private void _LoadCourseInfo() 
         {
-            clsCourse course = clsCourse.Find(_CouresID);
+            
+            txtCourseName.Text = _course.CourseName.ToString();
+            txtCredits.Text= _course.CreditHours.ToString();
 
-            txtCourseName.Text = course.CourseName.ToString();
-            txtCredits.Text=course.CreditHours.ToString();
-
-            clsProfessor professor = clsProfessor.Find(course.ProfessorID);
+            clsProfessor professor = clsProfessor.Find(_course.ProfessorID);
 
             _LoadProfessorData();
 
@@ -68,7 +70,26 @@ namespace UI
         }
         private void btnSave_Click(object sender, EventArgs e)
         {
-
+            
+            switch (_Mode) 
+            {
+                case enMode.Add:
+                    _GetDataIntoCourseObject();
+                    _course.Save();
+                    break;
+                case enMode.edit:
+                    _GetDataIntoCourseObject();
+                    _course.Update();
+                    break;
+            }
+             this.Close();
+        }
+        private void _GetDataIntoCourseObject() 
+        {
+            _course.CourseName = txtCourseName.Text;
+            _course.CreditHours = int.Parse(txtCredits.Text);
+            _course.ProfessorID = cmbProfessor.SelectedIndex + 1;
+            
         }
     }
 }

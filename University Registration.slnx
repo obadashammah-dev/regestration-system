@@ -20,5 +20,6 @@
     <Project Path="frmCouerses/frmCouerses.csproj" Id="b4eef9cd-b79e-4498-822d-c65d7ea3181a" />
     <Project Path="frmSaveCourse/frmSaveCourse.csproj" Id="f7b18298-5a31-40cd-bf80-ed42167e2974" />
     <Project Path="frmStudents/frmStudents.csproj" Id="bc15ec15-8090-44a4-b33b-cd849bb1db5b" />
+    <Project Path="Persentation/frmProfessors/frmProfessors.csproj" Id="2a6d81e0-b532-4ec7-93f6-ce5182c88beb" />
   </Folder>
 </Solution>

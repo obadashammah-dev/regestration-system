@@ -78,5 +78,18 @@ namespace UI
             frm.ShowDialog();
             _LoadData();
         }
+
+        private void btnDelete_Click(object sender, EventArgs e)
+        {
+            int CouresID = (int)dgvCourses.SelectedRows[0].Cells["CourseID"].Value;
+            DialogResult result = MessageBox.Show("Are u Sure You want to Delete Coures" + CouresID, "Delete", MessageBoxButtons.OKCancel);
+
+            if (result == DialogResult.OK) 
+                MessageBox.Show("Coures Deleted successfully");
+            else 
+                MessageBox.Show("Coures Deleted Faild");
+
+            _LoadData();
+        }
     }
 }
